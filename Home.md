@@ -6,4 +6,4 @@ If you think these objectives are worthwhile, please send me a message. At the m
 
 While there is no particular software development paradigm associated with this project, my own methodology is some kind of TDD with at least a planning document or two floating around. I'm pretty flexible, but I think scrum is where good software goes to die a slow, painful death. As such, I like to spend a lot of time on maintenance, test writing, and documentation. 
 
-For an overview of this project, please visit [the README file](master/README.md).
+For an overview of this project, please visit [the README file](../master/README.md).
